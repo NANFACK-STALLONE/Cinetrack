@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@+id/context_status" android:title="Modifier le statut" />
+    <item android:id="@+id/context_rating" android:title="Modifier la note" />
+    <item android:id="@+id/context_delete" android:title="Supprimer" />
+</menu>

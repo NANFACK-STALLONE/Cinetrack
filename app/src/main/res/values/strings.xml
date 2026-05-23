@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">ActionVault</string>
+    <string name="tmdb_key_hint">Cle API TMDB</string>
+</resources>
